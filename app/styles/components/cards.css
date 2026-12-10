@@ -220,9 +220,14 @@
 }
 
 .jobs-container {
+  /* Wide enough to hold the longest range on one line
+     ("September 2026 – December 2026"); the spine and its tick
+     are placed from this too, so they move with it. */
+  --job-gutter: 13rem;
+
   position: relative;
   display: grid;
-  grid-template-columns: 11rem minmax(0, 1fr);
+  grid-template-columns: var(--job-gutter) minmax(0, 1fr);
   gap: 0 2.5rem;
   padding: 0 0 3rem;
   background: none;
@@ -235,7 +240,7 @@
 .jobs-container::before {
   content: '';
   position: absolute;
-  left: calc(11rem + 1.25rem);
+  left: calc(var(--job-gutter) + 1.25rem);
   top: 0.6rem;
   bottom: 0;
   width: var(--rule);
@@ -252,10 +257,10 @@
   background: linear-gradient(to bottom, var(--color-border), transparent);
 }
 
-/* Tick marking this role's position on the spine. */
+/* Tick marking this role's position on the spine (centred in the gap). */
 .job-marker {
   position: absolute;
-  left: calc(11rem + 1.25rem);
+  left: calc(var(--job-gutter) + 1.25rem);
   top: 0.6rem;
   width: 7px;
   height: 7px;

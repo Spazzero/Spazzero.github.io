@@ -14,15 +14,13 @@ export interface Position {
 const work: Position[] = [
   {
     name: 'Covalent Capital',
-    position: 'DCM Analyst & Data Engineer Intern',
+    position: 'Debt Capital Market Data Engineer Intern',
     url: 'https://www.covacap.com/',
     startDate: '2026-09-01',
-    // Left open so the role renders as "Present" and satisfies the
-    // at-least-one-current-position invariant in work.test.ts. Set
-    // endDate: '2026-12-31' once the internship actually ends.
+    endDate: '2026-12-31',
     highlights: [
-      'Supporting market data across the full bond primary issuance lifecycle \u2014 from origination and deal capture to bookbuilding, pricing, settlement, and post-issue reference-data maintenance.',
-      'Sourced and compiled 200+ fragmented corporate bond documents across European issuers (Greece, Hungary, Germany), resolving reference-data gaps to enable database reconciliation and analysis.',
+      'Architected a hybrid rules-based and LLM data pipeline that classifies ~1,000 monthly credit rating and corporate news events by issuer, sector and country. It combines headless-browser web scraping, regex entity matching, caching, model fallback and backoff to cut inference costs; Wrote a 20-page technical handover report that was approved for backend integration.',
+      "Developed a UK Macroeconomic Dashboard for the company's data platform, integrating Bank of England and UK Office for National Statistics REST APIs to retrieve, parse, and display 24 time series across inflation, labour, growth, and financial conditions.",
     ],
   },
   {
